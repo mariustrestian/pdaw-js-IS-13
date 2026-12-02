@@ -56,4 +56,15 @@ btnReset.addEventListener("click", function () {
     update();
 });
 
+document.addEventListener("keydown", function (event) {
+    if (event.key === "ArrowUp" && count < 20) {
+        count = count + 1;
+        update();
+    }
+    if (event.key === "ArrowDown" && count > 0) {
+        count = count - 1;
+        update();
+    }
+});
+
 update();
